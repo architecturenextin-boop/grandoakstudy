@@ -1,8 +1,8 @@
 var APP_DATA = {
   "scenes": [
     {
-      "id": "0-study_1",
-      "name": "STUDY_1",
+      "id": "0-study-",
+      "name": "study ",
       "levels": [
         {
           "tileSize": 256,
